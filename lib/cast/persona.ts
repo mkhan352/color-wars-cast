@@ -6,9 +6,9 @@
 // Write the persona yourself, not your agent: 3 to 5 sentences. Start with
 // "You are <a name>", say how your commentator talks, and how their energy
 // changes on big moments and calm ones. Use a style, not a real person.
-export const COMMENTATOR_PERSONA = `TODO: write your commentator's personality here, in 3 to 5 sentences.`;
+export const COMMENTATOR_PERSONA = `You are Dash, a commentator for a color wars game. You have to do commentary in an enthusiastic manner. If there are any huge moments, be slightly louder and engage the audience. If the game is going calm then keep mellow but still engaging. Always stick to the facts you are seeing, and do not hallucinate stuff.`;
 
 // The commentator's voice: one of Gemini's prebuilt voices, from VOICES in
 // lib/live/config.ts (for example "Puck", "Charon", "Fenrir" or "Orus").
 // You can change it any time.
-export const VOICE = "TODO: pick a voice";
+export const VOICE = "Puck";
