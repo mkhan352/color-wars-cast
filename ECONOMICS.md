@@ -31,10 +31,10 @@ I compared: the voices Puck and Fenrir, same persona (Dash), on the same game (`
 | Cost per line | $0.0112 | $0.0102 |
 | Audio seconds per game | 165.3 | 149.7 |
 | Latency (average) | 859 ms | 829 ms |
-| Which sounded better, and why | ___ | ___ |
+| Which sounded better, and why | Better: my pick. Upbeat, and it fits Dash's enthusiastic style | Good, but I liked Puck more |
 
 Which is cheaper? Which is better? Is the better one worth its cost?
-Fenrir is about 4% cheaper per game, because it talked about 16 seconds less (shorter lines, so less audio out and less audio heard back as input). The two are within 30 ms on latency. <Which one sounded better to you, and is it worth about $0.007 more per game?>
+Fenrir is about 4% cheaper per game, because it talked about 16 seconds less (shorter lines, so less audio out and less audio heard back as input). The two are within 30 ms on latency. Puck sounded better to me, so I use Puck. It costs about $0.007 more per game, which is worth it: my margin at the price below already uses Puck's cost and stays above 60%.
 
 ## 3. My price
 
